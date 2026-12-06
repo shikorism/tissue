@@ -3,12 +3,17 @@ import ts from 'typescript-eslint';
 import globals from 'globals';
 import prettierRecommended from 'eslint-plugin-prettier/recommended';
 import jquery from 'eslint-plugin-jquery';
+import eslintReact from '@eslint-react/eslint-plugin';
 import { globalIgnores } from 'eslint/config';
 
 export default [
     js.configs.recommended,
     ...ts.configs.recommended,
     prettierRecommended,
+    {
+        files: ['**/*.ts', '**/*.tsx'],
+        ...eslintReact.configs['recommended-typescript'],
+    },
     {
         files: ['**/*.js', '**/*.ts', '**/*.tsx'],
         plugins: {
