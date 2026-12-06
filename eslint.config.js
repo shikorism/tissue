@@ -34,12 +34,6 @@ export default [
             '@typescript-eslint/no-unused-vars': ['warn', { argsIgnorePattern: '^_' }],
             'jquery/no-ajax': 2,
             'jquery/no-ajax-events': 2,
-            'react/prop-types': 0,
-        },
-        settings: {
-            react: {
-                version: 'detect',
-            },
         },
     },
     globalIgnores(['frontend/api/schema.ts']),
