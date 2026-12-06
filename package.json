@@ -38,7 +38,7 @@
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
     "@types/react-modal": "^3.16.3",
-    "@typespec/compiler": "^1.11.0",
+    "@typespec/compiler": "^1.16.0",
     "@typespec/http": "^1.11.0",
     "@typespec/openapi": "^1.11.0",
     "@typespec/openapi3": "^1.11.0",
