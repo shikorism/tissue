@@ -3,12 +3,17 @@ import ts from 'typescript-eslint';
 import globals from 'globals';
 import prettierRecommended from 'eslint-plugin-prettier/recommended';
 import jquery from 'eslint-plugin-jquery';
+import eslintReact from '@eslint-react/eslint-plugin';
 import { globalIgnores } from 'eslint/config';
 
 export default [
     js.configs.recommended,
     ...ts.configs.recommended,
     prettierRecommended,
+    {
+        files: ['**/*.ts', '**/*.tsx'],
+        ...eslintReact.configs['recommended-typescript'],
+    },
     {
         files: ['**/*.js', '**/*.ts', '**/*.tsx'],
         plugins: {
@@ -34,12 +39,6 @@ export default [
             '@typescript-eslint/no-unused-vars': ['warn', { argsIgnorePattern: '^_' }],
             'jquery/no-ajax': 2,
             'jquery/no-ajax-events': 2,
-            'react/prop-types': 0,
-        },
-        settings: {
-            react: {
-                version: 'detect',
-            },
         },
     },
     globalIgnores(['frontend/api/schema.ts']),

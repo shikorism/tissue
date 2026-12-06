@@ -15,7 +15,9 @@ type FavoriteTagsProps = {
 
 export const FavoriteTags: React.FC<FavoriteTagsProps> = ({ tags, onClickTag }) => {
     const { user: me } = useCurrentUser();
-    if (!me) return null;
+    if (!me) {
+        throw new Error('invalid context');
+    }
 
     const [{ data: mostlyUsedTags }, { data: mostlyUsedMetaTags }, { data: recentlyUsedTags }] = useSuspenseQueries({
         queries: [
