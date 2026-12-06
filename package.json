@@ -41,7 +41,7 @@
     "@typespec/compiler": "^1.11.0",
     "@typespec/http": "^1.11.0",
     "@typespec/openapi": "^1.11.0",
-    "@typespec/openapi3": "^1.11.0",
+    "@typespec/openapi3": "^1.16.0",
     "@vitejs/plugin-react": "^6.0.1",
     "bootstrap": "^4.6.2",
     "cal-heatmap": "^4.2.4",
