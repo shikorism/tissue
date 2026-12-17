@@ -71,7 +71,7 @@
     "popper.js": "^1.14.7",
     "postcss": "^8.5.23",
     "postcss-scss": "^4.0.9",
-    "prettier": "^3.10.2",
+    "prettier": "^3.10.3",
     "qs": "^6.16.1",
     "radix-ui": "^1.6.2",
     "react": "^19.2.5",
